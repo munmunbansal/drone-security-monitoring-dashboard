@@ -1,6 +1,6 @@
 # drone-security-monitoring-dashboard
 
-A working prototype built for the **FlytBase Agentic AI Engineer** assignment. It analyzes a simulated 24-hour drone patrol feed, flags real security and safety alerts, stores every frame in a searchable database, and lets operators ask follow-up questions in plain English.
+A working prototype built which analyzes a simulated 24-hour drone patrol feed, flags real security and safety alerts, stores every frame in a searchable database, and lets operators ask follow-up questions in plain English.
 
 **Live Demo:** `https://flytbase-drone-agent-wggy.onrender.com`
 
